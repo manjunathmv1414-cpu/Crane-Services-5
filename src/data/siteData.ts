@@ -1,12 +1,21 @@
+import heroCraneImg from '../assets/images/hero_architectural_crane_1795363939977.jpg';
+import verticalCraneImg from '../assets/images/editorial_vertical_crane_1795363939103.jpg';
+import equipment3DImg from '../assets/images/equipment_isometric_crane_1795363939139.jpg';
+import industrialMachineryImg from '../assets/images/service_industrial_machinery_1795363940801.jpg';
+import infrastructureBridgeImg from '../assets/images/service_infrastructure_bridge_1795363944127.jpg';
+import structuralSteelImg from '../assets/images/service_structural_steel_1795363941079.jpg';
+import warehouseLogisticsImg from '../assets/images/service_warehouse_logistics_1795363940440.jpg';
+import equipmentRelocationImg from '../assets/images/service_equipment_relocation_1795363939510.jpg';
+
 export const IMAGES = {
-  heroCrane: '/src/assets/images/hero_architectural_crane_1795363939977.jpg',
-  verticalCrane: '/src/assets/images/editorial_vertical_crane_1795363939103.jpg',
-  equipment3D: '/src/assets/images/equipment_isometric_crane_1795363939139.jpg',
-  industrialMachinery: '/src/assets/images/service_industrial_machinery_1795363940801.jpg',
-  infrastructureBridge: '/src/assets/images/service_infrastructure_bridge_1795363944127.jpg',
-  structuralSteel: '/src/assets/images/service_structural_steel_1795363941079.jpg',
-  warehouseLogistics: '/src/assets/images/service_warehouse_logistics_1795363940440.jpg',
-  equipmentRelocation: '/src/assets/images/service_equipment_relocation_1795363939510.jpg',
+  heroCrane: heroCraneImg,
+  verticalCrane: verticalCraneImg,
+  equipment3D: equipment3DImg,
+  industrialMachinery: industrialMachineryImg,
+  infrastructureBridge: infrastructureBridgeImg,
+  structuralSteel: structuralSteelImg,
+  warehouseLogistics: warehouseLogisticsImg,
+  equipmentRelocation: equipmentRelocationImg,
 } as const;
 
 export const COMPANY = {
