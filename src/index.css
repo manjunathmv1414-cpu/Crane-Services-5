@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aubergine: #755179;
+  --color-aubergine-mid: #5E3F62;
+  --color-aubergine-deep: #462D4A;
+  --color-aubergine-dark: #2C1B30;
+  --color-ivory: #E7E0D4;
+  --color-ivory-light: #F2EDE5;
+  --color-ivory-warm: #DDD4C4;
+  --color-champagne: #D4C09C;
+  --color-gold: #B69E6E;
+  --color-gold-deep: #987F50;
+  --color-olive: #7C6E4C;
+  --color-olive-dark: #4A412D;
+  --color-ink: #27211C;
+
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural diagonal image masks inspired by crane boom angles */
+.clip-boom-tr {
+  clip-path: polygon(0 0, 88% 0, 100% 14%, 100% 100%, 0 100%);
+}
+
+.clip-boom-bl {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%, 0 88%);
+}
+
+.clip-boom-diag {
+  clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
+}
+
+.clip-boom-chamfer {
+  clip-path: polygon(0 6%, 6% 0, 100% 0, 100% 94%, 94% 100%, 0 100%);
+}
+
+/* Subtle engineering blueprint grid background */
+.bg-blueprint-light {
+  background-image:
+    linear-gradient(to right, rgba(124, 110, 76, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(124, 110, 76, 0.11) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-blueprint-dark {
+  background-image:
+    linear-gradient(to right, rgba(212, 192, 156, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 192, 156, 0.09) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Custom horizontal scrollbar for industry showcase */
+.industry-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.industry-scroll::-webkit-scrollbar-track {
+  background: rgba(124, 110, 76, 0.14);
+}
+.industry-scroll::-webkit-scrollbar-thumb {
+  background: #B69E6E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

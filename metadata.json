@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Lifting — Crane Rental & Heavy Lifting Solutions",
+  "description": "Precision crane rental and heavy lifting solutions for construction, industrial manufacturing, warehousing, and infrastructure development projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
